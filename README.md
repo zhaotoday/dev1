@@ -65,6 +65,7 @@
 - [redis-windows](https://github.com/redis-windows/redis-windows)
 
 #### 产品
+- [Tencent EdgeOne Makers](https://makers.edgeone.link/)
 - [ip2region](https://ip2region.net/)
 - [free-fs](https://free-fs.top/zh)
 - [bright](https://www.bright.cn/)
